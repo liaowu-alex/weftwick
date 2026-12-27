@@ -1,6 +1,6 @@
 [![English](https://img.shields.io/badge/English-5544DA?style=flat-square)](README.md) [![简体中文](https://img.shields.io/badge/简体中文-444655?style=flat-square)](README.zh-CN.md)
 
-# <img src="public/mark.svg" width="32" alt=""> Weftwick
+# <img src="https://cdn.jsdelivr.net/gh/liaowu-alex/weftwick@f1f154a3ac0a26539405ab36446d7222fcff0d2a/public/mark.svg" width="32" alt=""> Weftwick
 
 ![Node.js](https://img.shields.io/badge/Node.js-24%2B-336443?style=flat-square) ![React](https://img.shields.io/badge/React-19-28516B?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-174764?style=flat-square&logo=sqlite) ![Hermes Agent](https://img.shields.io/badge/Hermes_Agent-5544DA?style=flat-square)
 
@@ -10,7 +10,7 @@ Weftwick is a self-hosted AI workspace for companies. Marketing can check a requ
 
 [Quick start](#quick-start) · [Walk through a handoff](#from-meeting-to-sign-off) · [Publish a skill](#from-one-slide-to-a-shared-skill) · [Server setup](#running-the-ai-features) · [Design](DESIGN.md)
 
-![The same request before and after a prompt revision, with two corrected cases and a line-by-line comparison](docs/images/evaluation-diff.png)
+![The same request before and after a prompt revision, with two corrected cases and a line-by-line comparison](https://cdn.jsdelivr.net/gh/liaowu-alex/weftwick@f1f154a3ac0a26539405ab36446d7222fcff0d2a/docs/images/evaluation-diff.png)
 
 *Two genuine buying inquiries were routed to manual review. The final run corrected both and kept a supplier pitch out of the sales queue. These are 12 fictional test cases reused during tuning. A perfect rerun tells us those cases passed, and leaves production performance open.*
 
@@ -37,7 +37,7 @@ Open [127.0.0.1:4280](http://127.0.0.1:4280/). The first local start creates **`
 
 The UI and detailed engineering notes are in Simplified Chinese. The screenshots follow a completed trial. A new workspace starts without that presentation, skill or conversation history. The steps below recreate them.
 
-![The work queue groups requests by owner, department, priority and progress](docs/images/team-inbox.png)
+![The work queue groups requests by owner, department, priority and progress](https://cdn.jsdelivr.net/gh/liaowu-alex/weftwick@f1f154a3ac0a26539405ab36446d7222fcff0d2a/docs/images/team-inbox.png)
 
 ## From meeting to sign-off
 
@@ -48,11 +48,11 @@ Last week, 34 of 120 overseas inquiries waited until the next day for a sales as
 3. **Inspect the mistakes.** As `algorithm`, open **海外官网询盘自动分派 → 开始模型评测**. Inspect the English text, expected route and model reasoning for each mismatch. Four routing checks run separately with simulated responses. Review the report before returning it to Marketing.
 4. **Decide what counts as fixed.** As `member`, accept the report or send the misses back with a reason. The algorithm team can edit the proposed prompt, rerun the cases and compare versions. Check new errors as well as fixes. Marketing makes the final decision.
 
-![The requirements draft and the numbered meeting lines that support it](docs/images/prd-source.png)
+![The requirements draft and the numbered meeting lines that support it](https://cdn.jsdelivr.net/gh/liaowu-alex/weftwick@f1f154a3ac0a26539405ab36446d7222fcff0d2a/docs/images/prd-source.png)
 
 In the trial, an intermediate revision recovered both missed buyers but also sent a supplier to Sales. The next revision clarified the direction of the purchase. The final report below shows all 12 routes and the separate rule checks. Try a fresh holdout set before making a release decision.
 
-![Final local evaluation, including the supplier case EN-04 and four independent routing checks](docs/images/evaluation-final.png)
+![Final local evaluation, including the supplier case EN-04 and four independent routing checks](https://cdn.jsdelivr.net/gh/liaowu-alex/weftwick@f1f154a3ac0a26539405ab36446d7222fcff0d2a/docs/images/evaluation-final.png)
 
 [Meeting formats](docs/wecom.md) · [Engineering handoff](docs/acceptance/tech-plan.md) · [Evaluation notes](docs/acceptance/evaluation.md)
 
@@ -61,7 +61,7 @@ In the trial, an intermediate revision recovered both missed buyers but also sen
 
 The seven routes cover product requests, marketing campaigns, expense claims, external contracts, employment contracts, incidents and model evaluation. Eight local rule-based tools handle tasks including order reconciliation, budget analysis and duplicate receipt checks. A reviewer can trace decisions in the run history. The metric calculator compares numbers supplied by the user. Live inference for the 12 inquiries is specific to the procurement example.
 
-![Engineering notes and the sequence of departments that handled the request](docs/images/team-handoff.png)
+![Engineering notes and the sequence of departments that handled the request](https://cdn.jsdelivr.net/gh/liaowu-alex/weftwick@f1f154a3ac0a26539405ab36446d7222fcff0d2a/docs/images/team-handoff.png)
 
 </details>
 
@@ -74,12 +74,12 @@ A slide says “ready to launch” after a small trial. Marketing asks Engineeri
 3. As `member`, open **对比改动**, check that the other slides stayed intact and choose **标记为已解决**. 吴越 gets a confirmation in his inbox. The visible page checks for updates every 20 seconds.
 4. Select **提炼为技能** on the resolved thread. Remove project names, figures and personal details, then submit the method. A different reviewer or administrator can return it for edits or approve it through **审批中心 → 技能审核**.
 
-![A resolved slide comment beside the previous and revised versions of slide 3](docs/images/resolved-slide.png)
+![A resolved slide comment beside the previous and revised versions of slide 3](https://cdn.jsdelivr.net/gh/liaowu-alex/weftwick@f1f154a3ac0a26539405ab36446d7222fcff0d2a/docs/images/resolved-slide.png)
 
 <details>
 <summary>What does a reviewer approve?</summary>
 
-![A reviewer reads the proposed steps and records a decision](docs/images/skill-review.png)
+![A reviewer reads the proposed steps and records a decision](https://cdn.jsdelivr.net/gh/liaowu-alex/weftwick@f1f154a3ac0a26539405ab36446d7222fcff0d2a/docs/images/skill-review.png)
 
 Compare the draft with the [example SKILL.md](docs/examples/release-retrospective/SKILL.md). It tells the writer to leave missing thresholds unconfirmed and keep sample results separate from production claims. This file documents the example. The app loads the version approved in its own database.
 
@@ -89,7 +89,7 @@ As `algorithm`, open **AI 对话 → 技能库**, choose the approved version an
 
 > We tested 50 product searches. 46 ranked as expected. The algorithm team will retest the other four. Engineering will verify that timeouts return the original ranking. Write a one-slide review in Chinese.
 
-![The algorithm team reuses the approved writing steps on a product search trial](docs/images/skill-reuse.png)
+![The algorithm team reuses the approved writing steps on a product search trial](https://cdn.jsdelivr.net/gh/liaowu-alex/weftwick@f1f154a3ac0a26539405ab36446d7222fcff0d2a/docs/images/skill-reuse.png)
 
 Only the reviewed instructions are shared. The original deck keeps its access list and each employee’s [conversation history](docs/images/hermes-history.png) stays separate. Reusing a skill does not train the model.
 
