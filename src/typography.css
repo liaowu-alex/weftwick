@@ -1,0 +1,46 @@
+/* Use installed faces first. Map the CSS weights to Xiaomi's named VF instances. */
+@font-face {
+  font-family: MiSans;
+  src:
+    local('MiSans Regular'),
+    local('MiSans-Regular'),
+    local('MiSans'),
+    url('/fonts/MiSansVF.ttf') format('truetype');
+  font-variation-settings: 'wght' 330;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: MiSans;
+  src:
+    local('MiSans Medium'),
+    local('MiSans-Medium'),
+    url('/fonts/MiSansVF.ttf') format('truetype');
+  font-variation-settings: 'wght' 380;
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: MiSans;
+  src:
+    local('MiSans Semibold'),
+    local('MiSans-Semibold'),
+    url('/fonts/MiSansVF.ttf') format('truetype');
+  font-variation-settings: 'wght' 520;
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: MiSans;
+  src:
+    local('MiSans Bold'),
+    local('MiSans-Bold'),
+    url('/fonts/MiSansVF.ttf') format('truetype');
+  font-variation-settings: 'wght' 630;
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}

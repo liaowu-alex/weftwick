@@ -1,0 +1,119 @@
+.top button.oi-bell {
+  flex: none;
+  padding: 0 9px;
+  border-radius: 7px;
+  background: #f1efff;
+  color: #4c3dc7;
+  font: var(--caption);
+  font-weight: 500;
+  gap: 6px;
+}
+.top button.oi-bell:hover {
+  background: #e9e6ff;
+}
+.oi-list {
+  min-width: 0;
+}
+.oi-list h3 {
+  margin-bottom: 4px;
+}
+.oi-list h3 small,
+.oi-list summary {
+  color: var(--muted);
+  font: var(--caption);
+}
+.oi-list summary {
+  padding: 6px 0;
+  cursor: pointer;
+}
+.oi-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 16px;
+  width: 100%;
+  gap: 5px 10px;
+  padding: 13px 0;
+  text-align: left;
+  white-space: normal;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+}
+.oi-row:hover {
+  background: #f8f8fe;
+}
+.oi-row > svg {
+  grid-area: 1 / 2 / 4;
+  color: var(--muted);
+}
+.oi-row.oi-confirmed > svg {
+  grid-row: 1 / 5;
+}
+.oi-confirmed .oi-meta b {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #12634e;
+}
+.oi-confirmed .oi-meta b svg {
+  width: 15px;
+  height: 15px;
+  color: inherit;
+}
+.oi-confirmed .oi-revision {
+  font: var(--caption);
+  color: #55627b;
+}
+.oi-confirmed .oi-preview {
+  color: #22634f;
+}
+.oi-meta {
+  display: flex;
+  gap: 4px 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  font: var(--caption);
+  color: var(--muted);
+}
+.oi-meta b {
+  color: var(--ink);
+  font-size: 13px;
+}
+.oi-meta time {
+  margin-left: auto;
+}
+.oi-meta .oi-new {
+  color: #4c3dc7;
+  font-weight: 500;
+}
+.oi-file {
+  font-weight: 600;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.oi-preview {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  font-weight: 400;
+  color: #546078;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 460px) {
+  .top button.oi-bell {
+    padding: 0 6px;
+    gap: 4px;
+  }
+  .top .crumb:has(button) + .local-mode:has(~ .oi-bell) {
+    display: none;
+  }
+  .top .crumb:has(button) {
+    margin-right: auto;
+  }
+}
+@media (max-width: 374px) {
+  .top .oi-bell .oi-suffix {
+    display: none;
+  }
+}

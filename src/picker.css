@@ -1,0 +1,108 @@
+.rx-visually-hidden {
+  position: absolute;
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.rx-picker {
+  min-width: 0;
+  position: relative;
+  max-width: 100%;
+}
+.rx-trigger {
+  justify-content: space-between;
+  width: 100%;
+  font-size: 13px;
+  font-weight: 500;
+}
+.rx-value {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  gap: 7px;
+}
+.rx-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.rx-trigger .rx-caret {
+  width: 14px;
+  height: 14px;
+  color: var(--muted);
+  margin-left: 3px;
+  transition: transform 0.16s;
+}
+.rx-trigger[aria-expanded='true'] .rx-caret {
+  transform: rotate(180deg);
+}
+.rx-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 25;
+}
+.rx-layer > * {
+  pointer-events: auto;
+}
+.rx-popup {
+  z-index: 105;
+  min-width: max(154px, var(--trigger-width));
+  max-width: min(calc(100vw - 20px), 420px);
+  outline: none;
+}
+.rx-surface {
+  padding: 5px;
+  border: 1px solid var(--line);
+  box-shadow:
+    0 7px 30px #1522531a,
+    0 2px 5px #12224009;
+  background: white;
+  border-radius: 10px;
+}
+.rx-list {
+  outline: 0;
+  max-height: min(300px, 45vh);
+  overflow: auto;
+}
+.rx-option,
+.rx-copy {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.rx-option {
+  padding: 8px 10px;
+  cursor: pointer;
+  outline: 0;
+  font-size: 13px;
+  line-height: 20px;
+  border-radius: 6px;
+}
+.rx-option[data-selected] {
+  color: var(--violet);
+}
+.rx-option[data-focused],
+.rx-option[data-hovered] {
+  background: #f3f3fb;
+}
+.rx-copy {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0;
+  overflow-wrap: anywhere;
+}
+.rx-copy > span + span {
+  color: var(--muted);
+  font-size: 12px;
+}
+.rx-tick {
+  margin-left: auto;
+  display: flex;
+  width: 16px;
+}
+.rx-option .rx-tick svg {
+  width: 15px;
+  height: 15px;
+}

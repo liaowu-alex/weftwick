@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.local/
+.env*
+!.env.example
+*.sqlite*
+.DS_Store
+*.log
+__pycache__/
+*.py[cod]
+.sdd/
+/AGENTS.md
+*.zip
+*.pem
+*.key
+accounts.txt
+/public/fonts/

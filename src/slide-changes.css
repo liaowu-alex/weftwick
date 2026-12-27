@@ -1,0 +1,131 @@
+.slide-changes {
+  container-type: inline-size;
+  min-width: 0;
+  padding: 16px 0;
+  background: white;
+  color: var(--ink);
+  font: var(--control);
+  overflow-wrap: anywhere;
+}
+.sc-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 9px;
+  color: var(--muted);
+}
+.sc-heading strong {
+  color: var(--ink);
+  margin-right: 6px;
+  font: var(--section);
+}
+.sc-heading svg:first-child,
+.sc-heading span:last-child {
+  color: var(--violet);
+}
+.sc-info,
+.sc-label,
+.sc-muted {
+  color: var(--muted);
+  font: var(--caption);
+}
+.sc-info {
+  margin-top: 6px;
+}
+.sc-page {
+  margin: 16px 0;
+}
+.sc-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 10px 0 14px;
+}
+.sc-columns > div:first-child {
+  padding-right: 20px;
+}
+.sc-columns > div + div {
+  padding-left: 20px;
+  border-left: 1px solid var(--line);
+}
+.sc-label {
+  margin-bottom: 6px;
+}
+.sc-columns > div + div .sc-label {
+  color: var(--violet);
+}
+.sc-copy,
+.sc-field {
+  white-space: pre-wrap;
+  color: #414b63;
+  font-weight: 400;
+  line-height: 1.75;
+}
+.sc-copy > div:first-child {
+  color: var(--ink);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+.sc-copy mark {
+  color: #884237;
+  background: #fff1ec;
+}
+.sc-columns > div + div mark {
+  color: #13634f;
+  background: #e6f7ef;
+}
+.slide-changes details {
+  border-top: 1px solid var(--line);
+  margin-top: 10px;
+}
+.slide-changes details summary {
+  padding: 10px 0 0;
+  cursor: pointer;
+  font: var(--control);
+  color: var(--muted);
+}
+.slide-changes summary:hover,
+.slide-changes details[open] summary {
+  color: var(--violet);
+}
+@container (max-width: 550px) {
+  .sc-columns {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+  .sc-columns > div:first-child,
+  .sc-columns > div + div {
+    padding: 0;
+    border: 0;
+  }
+}
+
+.of-preview:has(.slide-changes) {
+  background: white;
+  padding-block: 8px 24px;
+}
+.of-body .of-sub:has(.of-line button:nth-child(3)) {
+  flex-wrap: wrap;
+  row-gap: 2px;
+  padding-block: 6px;
+}
+.of-body .of-sub .of-line {
+  flex-wrap: wrap;
+}
+.sc-copy > div + div {
+  margin-top: 7px;
+}
+.sc-copy mark {
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  padding-block: 2px;
+}
+@media (max-width: 660px) {
+  .of-body .of-sub {
+    flex-wrap: wrap;
+    row-gap: 2px;
+    padding-block: 6px;
+  }
+  .of-body .of-sub .of-line {
+    gap: 12px;
+  }
+}

@@ -1,0 +1,527 @@
+/* Keep the app chrome quiet. Dialogs and full-page reports have their own typography. */
+.frame > aside {
+  background: #f8f9fc;
+  border-color: #e9eaf1;
+}
+.frame > aside > .brand {
+  height: 64px;
+  gap: 8px;
+  letter-spacing: -0.8px;
+}
+.frame > aside > .brand img {
+  width: 28px;
+  height: 28px;
+}
+.frame > aside button.company {
+  background: #fff;
+  margin: 4px 0 3px;
+  border-color: #e2e5ee;
+  min-height: 35px;
+  box-shadow: 0 1px 2px #21264904;
+}
+.frame > aside nav section {
+  margin: 23px 0;
+}
+.frame > aside nav small {
+  color: #7b8498;
+  padding-bottom: 6px;
+}
+.frame > aside nav button {
+  min-height: 36px;
+  color: #485268;
+  border-radius: 6px;
+  transition:
+    background-color 140ms,
+    color 140ms;
+}
+.frame > aside nav button:hover,
+.frame > aside > button.side-help:hover,
+.frame > aside > button.profile:hover {
+  background: #eef0f6;
+  color: #242b40;
+}
+.frame > aside nav button[aria-current] {
+  color: #4e41ca;
+  background: #eae9ff;
+}
+.frame > aside nav button svg {
+  width: 16px;
+  height: 16px;
+}
+.frame > aside > .profile {
+  min-height: 65px;
+}
+.frame > .body > .top {
+  border-color: #eeeff4;
+  color: #323c51;
+}
+.frame > .body > .top .square {
+  color: #68728a;
+}
+.frame > .body > .top .square:hover {
+  color: #473bbd;
+}
+.frame > .body > .top .local-mode {
+  color: #6a7489;
+  font-size: 12px;
+}
+@media (min-width: 861px) {
+  .frame.shrunk > aside > .brand {
+    gap: 0;
+  }
+}
+
+/* A single work surface. Container widths include the collapsed navigation state. */
+.frame:has(.workspace > .flow-inbox) > .body {
+  background: white;
+  min-height: 100dvh;
+}
+.flow-inbox {
+  container-type: inline-size;
+  container-name: inbox;
+  color: #20283b;
+}
+.flow-inbox > .head {
+  gap: 12px;
+  margin-bottom: 15px;
+}
+.flow-inbox > .head button {
+  min-height: 33px;
+  border-radius: 6px;
+  padding: 5px 12px;
+}
+.flow-inbox > .head button:not(.primary) {
+  color: #3b455b;
+  border-color: #e0e3ed;
+}
+.inbox-shortcuts {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 13px;
+  padding: 7px 10px;
+  background: #f7f8fb;
+  border-radius: 7px;
+}
+.inbox-shortcuts h2 {
+  flex: none;
+  font: var(--caption);
+  color: #70798d;
+  padding-inline: 5px 15px;
+  border-right: 1px solid #dfe3ed;
+}
+.inbox-links {
+  display: flex;
+  align-items: center;
+  gap: clamp(2px, 1.2cqw, 18px);
+  min-width: 0;
+}
+.inbox-links button.plain {
+  min-height: 30px;
+  padding: 4px clamp(5px, 0.75cqw, 11px);
+  border-radius: 5px;
+  gap: 6px;
+  color: #404a60;
+  font: var(--control);
+}
+.inbox-links .stamp {
+  width: 16px;
+  height: 16px;
+  background: transparent;
+  color: #68738d;
+}
+.inbox-links button.plain:hover,
+.inbox-links button.plain:focus-visible {
+  background: #ebeaff;
+  color: #4c40c9;
+}
+.inbox-links button:is(:hover, :focus-visible) .stamp {
+  color: inherit;
+}
+.flow-inbox .filters {
+  min-height: 56px;
+  padding: 0;
+  gap: 9px;
+  flex-wrap: nowrap;
+  border-bottom: 1px solid #e8eaf1;
+}
+.flow-inbox .tabs {
+  gap: clamp(15px, 2cqw, 28px);
+  width: auto;
+}
+.flow-inbox .tabs button.plain {
+  height: 56px;
+  font-size: 13px;
+  color: #606b80;
+}
+.flow-inbox .tabs button.active,
+.flow-inbox .tabs button.plain:hover {
+  color: #4d40cb;
+}
+.flow-inbox .tabs button.active:after {
+  bottom: -1px;
+  border-radius: 2px;
+}
+.flow-inbox .tabs span {
+  min-width: 18px;
+  padding: 0 4px;
+  font-size: 11px;
+  line-height: 18px;
+  height: 18px;
+  border-radius: 5px;
+  color: #574ccc;
+  background: #efedff;
+}
+.flow-inbox .filters .search,
+.flow-inbox .filters .rx-trigger {
+  min-height: 31px;
+  height: 31px;
+  border-radius: 6px;
+  border-color: #e4e6ef;
+}
+.flow-inbox .filters .search {
+  width: clamp(205px, 19cqw, 272px);
+  color: #727e95;
+  background: #fff;
+  flex: 0 1 auto;
+}
+.flow-inbox .filters .search:focus-within {
+  border-color: #8a81ed;
+}
+.flow-inbox .search input:not([type='checkbox']),
+.flow-inbox .rx-trigger {
+  font-size: 12px;
+}
+.flow-inbox .rx-trigger {
+  padding: 4px 10px;
+  color: #495369;
+}
+.flow-inbox .search svg {
+  width: 14px;
+}
+.flow-inbox .overflow {
+  border-radius: 0;
+}
+.flow-inbox .flow-table {
+  table-layout: fixed;
+  width: 100%;
+}
+.flow-inbox .flow-table :is(td, th) {
+  padding: 0 clamp(6px, 1cqw, 16px);
+}
+.flow-inbox .flow-table th {
+  height: 38px;
+  background: #fafbfc;
+  font-size: 12px;
+  color: #6b7589;
+}
+.flow-inbox .flow-table td {
+  height: 68px;
+  font:
+    400 13px/20px MiSans,
+    sans-serif;
+}
+.flow-inbox .flow-table tr {
+  border-bottom: 1px solid #eef0f5;
+  transition: background-color 140ms;
+}
+.flow-inbox .flow-table tbody tr:is(:hover, :focus-within) {
+  background: #f8f8ff;
+}
+.flow-inbox .flow-table :is(th, td):nth-child(2) {
+  width: 9%;
+}
+.flow-inbox .flow-table :is(th, td):nth-child(3) {
+  width: 12%;
+}
+.flow-inbox .flow-table :is(th, td):nth-child(4) {
+  width: 12%;
+}
+.flow-inbox .flow-table :is(th, td):nth-child(5) {
+  width: 14%;
+}
+.flow-inbox .flow-table :is(th, td):nth-child(6) {
+  width: 122px;
+}
+.flow-inbox .flow-table :is(th, td):last-child {
+  width: 85px;
+  text-align: right;
+}
+.flow-inbox .flow-table th:last-child {
+  padding-right: calc(clamp(6px, 1cqw, 16px) + 17px);
+}
+.flow-inbox .flow-table .inline {
+  gap: 11px;
+}
+.flow-inbox .flow-table .stamp {
+  width: 30px;
+  height: 30px;
+  border-radius: 7px;
+}
+.flow-inbox .inbox-subject {
+  min-width: 0;
+  flex: 1 1 auto;
+  overflow: hidden;
+}
+.flow-inbox .flow-table .row-name {
+  font:
+    500 14px/22px MiSans,
+    sans-serif;
+  color: #20283b;
+  min-height: 0;
+  max-width: 100%;
+  text-align: left;
+}
+.flow-inbox .flow-table .row-name:hover {
+  color: var(--violet);
+}
+.flow-inbox .flow-table .inline small {
+  display: flex;
+  gap: 8px;
+  white-space: nowrap;
+  max-width: 100%;
+  font-size: 11px;
+  align-items: center;
+  margin-top: 3px;
+  color: #758096;
+}
+.inbox-ref,
+.inbox-owner,
+.inbox-by {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+  white-space: nowrap;
+}
+.inbox-ref {
+  flex-shrink: 0;
+  font-variant-numeric: tabular-nums;
+}
+.inbox-owner {
+  flex: 0 1 auto;
+}
+.inbox-owner::before {
+  content: '·';
+  margin-right: 7px;
+}
+.inbox-sample {
+  color: #6e7890;
+  background: #f1f3f8;
+  padding: 0 4px;
+  font-size: 10px;
+  border-radius: 3px;
+  line-height: 16px;
+}
+.inbox-by {
+  display: block;
+  color: #323b50;
+  font-weight: 500;
+}
+.inbox-by + small {
+  margin-top: 2px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.flow-inbox .flow-table .date,
+.flow-inbox .flow-table .priority {
+  color: #657087;
+  font-size: 12px;
+}
+.flow-inbox .priority i {
+  width: 3px;
+}
+.flow-inbox .progress-title {
+  color: #414d66;
+  font-size: 12px;
+}
+.flow-inbox .track {
+  height: 3px;
+  width: min(84px, 95%);
+  margin-top: 6px;
+}
+.flow-inbox .track i {
+  height: 3px;
+}
+.flow-inbox .track .now {
+  background: #aba3fa;
+}
+.flow-inbox .inbox-action {
+  display: inline-flex;
+  gap: 3px;
+  align-items: center;
+  color: #73809b;
+  font: var(--control);
+  font-size: 12px;
+}
+.flow-inbox .inbox-action.ready {
+  color: #5247d5;
+}
+.inbox-action svg {
+  width: 13px;
+  height: 13px;
+}
+.flow-inbox .pagination {
+  padding: 14px 6px;
+  border-top: none;
+  gap: 12px;
+}
+.flow-inbox .pagination button:disabled {
+  opacity: 0.68;
+  border-color: transparent;
+}
+.inbox-hint {
+  margin: 0 6px;
+  color: #758096;
+  font: var(--caption);
+}
+@container inbox (max-width: 1050px) {
+  .inbox-owner {
+    display: none;
+  }
+}
+@container inbox (max-width: 918px) {
+  .inbox-shortcuts {
+    gap: 5px;
+    padding-inline: 6px;
+  }
+  .inbox-shortcuts h2 {
+    padding-inline: 4px 10px;
+  }
+  .inbox-links {
+    flex: 1;
+    gap: 0;
+    justify-content: space-between;
+  }
+  .inbox-links button.plain {
+    padding-inline: 4px;
+    font-size: 12px;
+  }
+  .flow-inbox .flow-table :is(th, td):nth-child(3) {
+    width: 94px;
+  }
+  .flow-inbox .flow-table :is(th, td):nth-child(4) {
+    width: 89px;
+  }
+  .flow-inbox .flow-table :is(th, td):nth-child(5) {
+    width: 89px;
+  }
+  .flow-inbox .flow-table :is(th, td):nth-child(2) {
+    width: 58px;
+  }
+  .flow-inbox .flow-table .stamp {
+    display: none;
+  }
+}
+@container inbox (max-width: 739px) {
+  .inbox-shortcuts h2,
+  .flow-inbox .flow-table :is(td, th):nth-child(6) {
+    display: none;
+  }
+  .inbox-links {
+    overflow-x: auto;
+    padding: 2px;
+    gap: 6px;
+  }
+  .flow-inbox .filters {
+    flex-wrap: wrap;
+    padding-bottom: 11px;
+    gap: 6px;
+  }
+  .flow-inbox .tabs {
+    width: 100%;
+    justify-content: flex-start;
+    overflow: visible;
+    gap: clamp(10px, 3.5cqw, 20px);
+  }
+  .flow-inbox .tabs button.plain {
+    height: 38px;
+    font-size: 12px;
+  }
+  .flow-inbox .tabs button.active:after {
+    bottom: 0;
+  }
+  .flow-inbox .filters .search {
+    flex: 1;
+    width: auto;
+    min-width: 96px;
+  }
+  .flow-inbox .flow-table .row-name {
+    font-size: 13px;
+  }
+  .frame .flow-inbox .flow-table :is(th, td):first-child {
+    position: static;
+    padding-left: 4px !important;
+  }
+}
+@container inbox (max-width: 600px) {
+  .flow-inbox > .head {
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .flow-inbox .head button {
+    padding-inline: 9px;
+    font-size: 12px;
+  }
+  .inbox-shortcuts {
+    margin-bottom: 9px;
+  }
+  .inbox-links {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .inbox-links button.plain {
+    flex-direction: column;
+    gap: 4px;
+    min-height: 46px;
+    padding: 3px 2px;
+    font-size: 11px;
+  }
+  .flow-inbox .flow-table :is(td, th):nth-child(5) {
+    width: 76px;
+  }
+  .flow-inbox .flow-table :is(td, th):nth-child(4) {
+    width: 74px;
+  }
+  .frame .flow-inbox .flow-table :is(td, th):nth-child(7) {
+    display: none;
+  }
+  .flow-inbox .flow-table :is(th, td):first-child {
+    width: auto;
+  }
+  .flow-inbox .flow-table .inline small {
+    gap: 5px;
+    font-size: 10px;
+  }
+  .flow-inbox .inbox-ref {
+    flex: 0 1 auto;
+    min-width: 0;
+  }
+  .flow-inbox .pagination {
+    padding: 10px 3px;
+    gap: 7px;
+  }
+}
+@container inbox (max-width: 420px) {
+  .flow-inbox .head h1 {
+    font-size: 18px;
+  }
+  .flow-inbox .head .actions {
+    gap: 6px;
+  }
+  .flow-inbox .head .actions button {
+    font-size: 12px;
+    min-height: 32px;
+  }
+  .flow-inbox .flow-table .row-name {
+    white-space: normal;
+    line-height: 18px;
+    overflow-wrap: anywhere;
+    padding-top: 4px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .flow-inbox .flow-table tr,
+  .frame > aside nav button {
+    transition: none;
+  }
+}

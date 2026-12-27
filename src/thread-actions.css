@@ -1,0 +1,64 @@
+.of-thread {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.of-thread ol {
+  list-style: none;
+  padding: 0 0 0 10px;
+  margin: 10px 0 0;
+  border-top: 1px solid #e0e2f1;
+}
+.of-thread li {
+  padding-top: 10px;
+}
+.of-thread-line {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 3px 7px;
+  min-width: 0;
+}
+.of-thread-line time {
+  margin-left: auto;
+  font: var(--caption);
+  color: var(--muted);
+}
+.of-thread-line svg.lucide {
+  width: 14px;
+  height: 14px;
+}
+.of-thread li svg {
+  color: var(--muted);
+}
+.of-thread .of-thread-line button {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.of-thread-compose,
+.of-thread-confirm {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 7px;
+  margin-top: 9px;
+}
+.of-thread-compose .of-thread-line {
+  justify-content: flex-end;
+  column-gap: 14px;
+}
+.of-thread button.primary {
+  padding: 5px 10px;
+  font-size: 12px;
+  min-height: 30px;
+}
+.of-thread-confirm button {
+  justify-self: start;
+}
+.of-thread-done {
+  color: #16664e;
+  margin-top: 10px;
+  font: var(--caption);
+}
+.of-thread-done strong {
+  font-size: 13px;
+}

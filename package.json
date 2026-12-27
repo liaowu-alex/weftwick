@@ -1,0 +1,32 @@
+{
+  "name": "weftwick",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "build": "tsc --noEmit && vite build",
+    "start": "node server/index.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "dev": "npm run build && npm start"
+  },
+  "dependencies": {
+    "docx": "9.21.0",
+    "fflate": "0.8.4",
+    "gsap": "3.15.1",
+    "lucide-react": "^0.577.0",
+    "pptxgenjs": "4.0.1",
+    "react": "^19.2.0",
+    "react-aria": "3.52.0",
+    "react-aria-components": "1.21.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.6"
+  }
+}

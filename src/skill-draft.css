@@ -1,0 +1,20 @@
+.sk-draft .fields { gap: 14px; }
+.sk-draft .fields label { display:grid; gap:6px; font-size:13px; }
+.sk-draft .fields :is(input,textarea) { font:var(--control); line-height:1.65; }
+.sk-draft .fields textarea { resize:vertical; min-height:120px; }
+.sk-draft details p, .sk-draft small, .sk-done p {
+  font: var(--caption);
+  line-height: 1.75;
+  color:var(--muted);
+}
+.sk-draft details p { margin-top:7px; }
+.sk-controls, .sk-status, .sk-library { display:flex; gap:8px; align-items:center; }
+.sk-controls { justify-content:flex-end; border-top:1px solid var(--line); padding:13px 22px; flex-wrap:wrap; }
+.sk-library { color:var(--violet); font:var(--control); text-decoration:none; }
+.sk-library:hover { text-decoration:underline; }
+.sk-status svg { color:var(--violet); animation: sk-turn 1.4s linear infinite; }
+.sk-done { display:grid; grid-template-columns:auto 1fr; gap:6px 8px; align-items:center; }
+.sk-done p {grid-column:2}
+.sk-done svg { color:#157054; }
+@keyframes sk-turn { to { transform:rotate(360deg) } }
+@media(prefers-reduced-motion:reduce){.sk-status svg{animation:none}}
